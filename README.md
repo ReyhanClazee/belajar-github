@@ -11,3 +11,8 @@ Repo latihan Reyhan buat belajar branch, issue, dan pull request di GitHub.
 
 
 
+
+## Catatan pull request
+
+Pull request dipakai buat mengusulkan perubahan dari branch terpisah sebelum digabung ke main. Di repo latihan ini, perubahan README diusulkan lewat pull request lalu di-merge setelah dicek.
+
